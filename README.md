@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.svg">
-  <img src="docs/img/banner-light.svg" alt="Re-WebNeco. WebNeco&#x27;s copy of a Hugo and Decap CMS site template." width="100%">
+  <img src="docs/img/banner-light.svg" alt="Re-Webneco. Webneco&#x27;s copy of a Hugo and Decap CMS site template." width="100%">
 </picture>
 
 # Hugo template for Decap CMS with Netlify Identity
 
-> **This is WebNeco's copy of the template [decaporg/one-click-hugo-cms](https://github.com/decaporg/one-click-hugo-cms).** Only two pictures of the site were changed here: `site/static/img/logo.svg` and `site/static/img/webneco-realestate.svg`. The texts are still the sample coffee shop of the template. The rest of this page is the original README.
+> **This is Webneco's copy of the template [decaporg/one-click-hugo-cms](https://github.com/decaporg/one-click-hugo-cms).** Only two pictures of the site were changed here: `site/static/img/logo.svg` and `site/static/img/webneco-realestate.svg`. The texts are still the sample coffee shop of the template. The rest of this page is the original README.
 
 This is a small business template built with [Hugo](https://gohugo.io) and [Decap CMS](https://github.com/decaporg/decap-cms), designed and developed by [Darin Dimitroff](https://twitter.com/deezel), [spacefarm.digital](https://www.spacefarm.digital).
 

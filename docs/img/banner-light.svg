@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Re-WebNeco. WebNeco&#x27;s copy of a Hugo and Decap CMS site template" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 'Nirmala UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Re-Webneco. Webneco&#x27;s copy of a Hugo and Decap CMS site template" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 'Nirmala UI', sans-serif">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f9fd"/><stop offset="1" stop-color="#dfe7f7"/></linearGradient></defs>
 <rect x="0" y="0" width="1280" height="360" rx="22" fill="url(#g)" />
 <g transform="translate(60 50) scale(0.59)"><rect x="0" y="0" width="440" height="440" rx="52" fill="#e3ebf8" />
 <rect x="46" y="62" width="348" height="290" rx="18" fill="#ffffff" /><path d="M46 106 v-26 a18 18 0 0 1 18 -18 h312 a18 18 0 0 1 18 18 v26 z" fill="#2b62c9" stroke="#2b62c9" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><circle cx="72" cy="84" r="7" fill="#ffffff" /><circle cx="96" cy="84" r="7" fill="#ffffff" /><circle cx="120" cy="84" r="7" fill="#ffffff" /><rect x="76" y="132" width="288" height="74" rx="10" fill="#5b8def" /><rect x="76" y="224" width="88" height="60" rx="9" fill="#a2b5d3" /><rect x="176" y="224" width="88" height="60" rx="9" fill="#a2b5d3" /><rect x="276" y="224" width="88" height="60" rx="9" fill="#a2b5d3" /><rect x="76" y="302" width="170" height="18" rx="8" fill="#a2b5d3" /><g transform="rotate(45 316 316)"><rect x="288" y="214" width="56" height="150" rx="8" fill="#e3ebf8" /><rect x="296" y="222" width="40" height="112" rx="6" fill="#f5b52e" /><path d="M296 340 h40 l-20 40 z" fill="#16202e" stroke="#16202e" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /></g>
 </g>
 <rect x="372" y="73" width="64" height="7" rx="3.5" fill="#2b62c9" />
-<text x="372" y="167" font-size="76" font-weight="700" fill="#16202e">Re-WebNeco</text>
-<text x="372" y="232" font-size="31" fill="#43505f">WebNeco&#x27;s copy of a Hugo</text>
+<text x="372" y="167" font-size="76" font-weight="700" fill="#16202e">Re-Webneco</text>
+<text x="372" y="232" font-size="31" fill="#43505f">Webneco&#x27;s copy of a Hugo</text>
 <text x="372" y="273" font-size="31" fill="#43505f">and Decap CMS site template</text>
 </svg>
